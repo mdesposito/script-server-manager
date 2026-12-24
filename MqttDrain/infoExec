@@ -1,0 +1,3 @@
+[23/11/26, 15:53:57] Mario Lubrino: pip install "paho-mqtt>=2.0"
+[23/11/26, 15:54:15] Mario Lubrino: export MQTT_USERNAME=... MQTT_PASSWORD=...
+python drain_mqtt_queue.py --host <broker> --port 8883 --tls --dump drained.jsonl

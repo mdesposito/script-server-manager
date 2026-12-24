@@ -1,0 +1,13 @@
+# Credenziali — mai committare
+credenziali.env
+
+# Dati drenati — file operativi locali
+**/drained.jsonl
+
+# Ambienti Python
+**/.venv/
+**/__pycache__/
+**/*.pyc
+
+# macOS
+.DS_Store
