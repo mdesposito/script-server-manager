@@ -3,6 +3,23 @@
 Ogni subproject è una cartella autonoma con il proprio `credenziali.env` e `avvia.sh`.
 Tutti girano su macOS.
 
+## Primi passi per i colleghi
+
+```bash
+git clone https://github.com/mdesposito/script-server-manager.git
+cd script-server-manager
+```
+
+Per ogni subproject che vuoi usare, entra nella cartella, copia il file di esempio e compila le credenziali reali:
+
+```bash
+cd <subproject>
+cp credenziali.env.example credenziali.env
+# apri credenziali.env e sostituisci i segnaposto con i valori reali
+```
+
+> `credenziali.env` è escluso da Git: le credenziali non vengono mai committate.
+
 ## Indice
 
 1. [MqttDrain](#mqttdrain) — svuota le code MQTT dei client offline
